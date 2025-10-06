@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 import unittest
 from unittest.mock import patch, Mock
 from functions_challenges import get_float, miles_to_km, relay_distance, relay_distance_input
