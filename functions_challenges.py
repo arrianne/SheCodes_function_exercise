@@ -7,10 +7,14 @@ def get_float(prompt_string: str):
     Arguments:
         - prompt_string: A string that will be shown to the user when they are
           prompted to input the number.
+          
 
     Returns:
         - A float converted from the user's input
     """
+    user_input = input(prompt_string)
+    return float(user_input)
+
     pass
 
 
@@ -27,6 +31,10 @@ def miles_to_km(distance_in_miles: float):
     Returns
         - a float representing the distance in kilometers
     """
+
+    km_per_mile = 1.60934
+    distance_in_km = distance_in_miles * km_per_mile
+    return distance_in_km   
     pass
 
 
